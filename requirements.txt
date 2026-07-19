@@ -1,0 +1,8 @@
+# AI Interview Prep Kit - Backend
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-multipart==0.0.9
+PyMuPDF==1.24.0
+google-generativeai
+groq==0.5.0
+python-dotenv==1.0.1
